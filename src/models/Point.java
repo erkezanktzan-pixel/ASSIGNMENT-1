@@ -13,7 +13,7 @@ public class Point {
     // distance(Point dest) - distance from current point to the dest point
     public double distance(Point dest){
         double dx = dest.x - x;
-        double dy = dest.y = y;
+        double dy = dest.y - y;
         return Math.sqrt(dx * dx + dy * dy);
     }
 
