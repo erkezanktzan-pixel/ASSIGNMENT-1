@@ -23,8 +23,8 @@ public class MyApplication {
             shape.addPoint(point);
         }
 
-        System.out.println(shape.calculatePerimeter());
-        System.out.println(shape.getLongestSide());
-        System.out.println(shape.getAverageSide());
+        System.out.println("Perimeter: " + shape.calculatePerimeter());
+        System.out.println("Longest Side: " + shape.getLongestSide());
+        System.out.println("Average Side: " + shape.getAverageSide());
     }
 }
