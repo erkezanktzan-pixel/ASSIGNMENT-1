@@ -5,7 +5,7 @@ public class Point {
     private double y;
 
     // constructor having both parameters
-    public Point(double x, double e){
+    public Point(double x, double y){
         this.x = x;
         this.y = y;
     }
